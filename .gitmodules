@@ -1,0 +1,3 @@
+[submodule "vendor/burner-wallet-2"]
+	path = vendor/burner-wallet-2
+	url = https://github.com/burner-wallet/burner-wallet-2
